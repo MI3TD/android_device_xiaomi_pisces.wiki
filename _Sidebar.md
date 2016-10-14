@@ -7,5 +7,5 @@
 * [QQ 内测群: 258186469](http://jq.qq.com/?_wv=1027&k=40Fep0f). 申请前请**仔细阅读**群介绍
 * [微博](http://weibo.com/xuefer/) | [MI3TD 交流论坛](http://yaosuke.com/)
 * 外链
-  * [扩大/合并 system 分区](http://www.miui.com/thread-3417138-1-1.html) (复杂)
+  * [扩大 system 分区](http://www.miui.com/thread-3417138-1-1.html) (复杂)
   * [合并 data 分区](http://www.miui.com/thread-2877895-1-1.html) (简单)
