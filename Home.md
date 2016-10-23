@@ -13,4 +13,6 @@
  1. http://pan.baidu.com/s/1nvyEcw5 (亲测 2Mbps, 即 260KB/s)
  1. http://cloud.189.cn/t/vqMFRj36ZNFr (电信用户首选, 亲测 80Mbps 即 9~10 MB/s)
 
+请刷入 TWRP 后进入 TWRP 再刷 A.WipeSystem.zip 然后 cm*.zip, 之后如果要刷别的 需要先刷 d.ResizeSystem.zip 再刷比如 xposed 跟 gapps
+
 版本修改记录请注意看本页右侧目录
