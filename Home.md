@@ -1,6 +1,11 @@
 # Welcome to the MI3TD wiki
 # 欢迎来到 MI3TD CM wiki
 
+## 下载地址
+公测版/TWRP/卡刷工具包/gapps/xposed 下载地址
+ * http://pan.baidu.com/s/1nvyEcw5 (亲测 2Mbps, 即 260KB/s)
+ * http://cloud.189.cn/t/vqMFRj36ZNFr (电信用户首选, 亲测 80Mbps 即 9~10 MB/s)
+
 ## 声明
 (2015-03-04 ~ 本页最后修改日)
 * 欢迎使用本包进行拼包或采用本组的源码仓库修改/编译打包, 但请务必标明移植作者为 Xuefer 与已成往shi
@@ -8,11 +13,6 @@
 * 迄今为止 MI3-TD 由 [xiaobai不会写shell](https://github.com/thune-xiaobai) 与本人共同完成移植的研究. 其中有源码级修改或实现, 不是简单拼包完成的. 所有其他声明自己实现 MI3TD 移植兼容 CM 的都是假的. 非 CM 的"移植"工作基于本 CM12/13/14 的基础, 采用重新编译或组包方式实现. 如 MoKee/FIUI 等. 本小组暂未制作 ROM 的兼容包. 建议从可靠作者可靠来源处下载
 * 此处发布的包为目前 MI3-TD 组首发包. 所有其他地方发布的修改包内包其他副作用均不由本小组负责. (包含但不限于: 盗窃数据, 窃取密码)
 本小组对本包所实现的功能是否正常不作任何承诺, 不承诺修改不承诺没问题, 如有问题还请反馈. 本小组对本 ROM/刷机所产生的数据损坏/硬件变砖的等后果不负责, 请自行备份数据, 学习刷机操作
-
-## 下载地址
-公测版/TWRP/卡刷工具包/gapps/xposed 下载地址
- * http://pan.baidu.com/s/1nvyEcw5 (亲测 2Mbps, 即 260KB/s)
- * http://cloud.189.cn/t/vqMFRj36ZNFr (电信用户首选, 亲测 80Mbps 即 9~10 MB/s)
 
 内测版 下载地址
  * 请查看内测群置顶
