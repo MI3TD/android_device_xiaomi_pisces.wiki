@@ -10,9 +10,14 @@
 本小组对本包所实现的功能是否正常不作任何承诺, 不承诺修改不承诺没问题, 如有问题还请反馈. 本小组对本 ROM/刷机所产生的数据损坏/硬件变砖的等后果不负责, 请自行备份数据, 学习刷机操作
 
 公测版/TWRP/卡刷工具包/gapps/xposed 下载地址
- 1. http://pan.baidu.com/s/1nvyEcw5 (亲测 2Mbps, 即 260KB/s)
- 1. http://cloud.189.cn/t/vqMFRj36ZNFr (电信用户首选, 亲测 80Mbps 即 9~10 MB/s)
+ * http://pan.baidu.com/s/1nvyEcw5 (亲测 2Mbps, 即 260KB/s)
+ * http://cloud.189.cn/t/vqMFRj36ZNFr (电信用户首选, 亲测 80Mbps 即 9~10 MB/s)
 
-请刷入 TWRP 后进入 TWRP 再刷 A.WipeSystem.zip 然后 cm*.zip, 之后如果要刷别的 需要先刷 d.ResizeSystem.zip 再刷比如 xposed 跟 gapps
+卡刷注意事项:
+ 1. 仅在以上地址下载的 TWRP 下卡刷 CM 避免出问题
+ 1. 先刷 A.WipeSystem.zip
+ 1. 刷入 cm*.zip
+ 1. 可选: 刷 d.ResizeSystem.zip (仅限于已扩大 system 分区)
+ 1. 可选: 最后刷入别的包, 比如 xposed 跟 gapps 等. 如果提示空间不足请注意上一条
 
 版本修改记录请注意看本页右侧目录
