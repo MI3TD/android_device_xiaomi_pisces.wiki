@@ -1,6 +1,6 @@
 * [[CM 12.1 更新日志]]
 * [[CM 13.0 更新日志]]
-* [[CM 14.0 更新日志]]
+* [[CM 14.1 更新日志]]
 * [[反馈问题]]
 * [MI3TDSettings](/MI3TD/android_packages_apps_MI3TDSettings) &raquo; [更新日志](/MI3TD/android_packages_apps_MI3TDSettings/releases)
 * [内核](/MI3TD/android_kernel_xiaomi_pisces) &raquo; [更新日志](/MI3TD/android_kernel_xiaomi_pisces/wiki/更新日志)
