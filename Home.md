@@ -3,7 +3,7 @@
 
 ## 下载地址
 公测版/TWRP/卡刷工具包/gapps/xposed 下载地址
- * http://pan.baidu.com/s/1nvyEcw5 (亲测 2Mbps, 即 260KB/s)
+ * http://pan.baidu.com/s/1nvyEcw5#list/path=%2FXuefer'sAndroid (亲测 2Mbps, 即 260KB/s)
  * http://cloud.189.cn/t/vqMFRj36ZNFr (电信用户首选, 亲测 80Mbps 即 9~10 MB/s)
 
 ## 声明
