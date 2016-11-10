@@ -9,4 +9,4 @@
 * 外链
   * [深度调整分区](http://www.miui.com/thread-3417138-1-1.html) (完美)
   * [合并分区教程](http://www.miui.com/thread-2877895-1-1.html) (限 data)
-* 贡献者名单
+* [[贡献者名单]]
