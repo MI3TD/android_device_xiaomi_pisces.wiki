@@ -4,7 +4,10 @@
 ## 预备2. 恢复出厂设置
 请先阅读 [[刷机教程 - 刷机必读|刷机教程]] 第 2 条
 
-1. TWRP 主界面点 "清除" 进去
+1. TWRP 主界面点右上角 "清除" 进去
+
+    [[https://github.com/MI3TD/tutorialres/blob/master/cm/Main.png|alt=octocat]]
+
 1. (如果你确信需要恢复出厂设置) 滑动确认恢复出厂设置
 
     [[https://github.com/MI3TD/tutorialres/blob/master/cm/0.1.1-FactoryReset.png|alt=octocat]]
@@ -14,7 +17,11 @@
     [[https://github.com/MI3TD/tutorialres/blob/master/cm/0.1.2-DalvikCache.png|alt=octocat]]
 
 ## 1. 进入卡刷界面选择目录
-1. 进入安装界面: 点击左上角 "安装", 如果看不到卡刷包请点击 "选择存储器", 选择后点确定, 自动进入 /sdcard (如果不是请手工浏览进去)
+1. TWRP 主界面点右上角 "安装" 进去
+
+    [[https://github.com/MI3TD/tutorialres/blob/master/cm/Main.png|alt=octocat]]
+
+1. 如果看不到卡刷包请滚动列表框到最底部, 如果还看不到请点击 "选择存储器", 选择后点确定, 自动进入 /sdcard (如果不是请手工浏览进去)
 
     [[https://github.com/MI3TD/tutorialres/blob/master/cm/1.1-SelectStorage.png|alt=octocat]]
 
@@ -36,5 +43,13 @@
 1. 选择 gapps 卡刷包: 点击 "添加更多卡刷包", 点击 opengapps-***.zip, 操作同上
 1. 选择 xposed 卡刷包: 点击 "添加更多卡刷包", 点击 xposed**.zip, 操作同上
 
+如遇到空间不足请仔细阅读 [[刷机教程 - 刷机必读|刷机教程]] 
+
 ## 3. 执行刷机
-1. 滑动确认刷入
+(前面只是选择了包, 这个步骤的操作才开始刷系统)
+
+1. (可选): 根据需要勾选 "安装完成后重启"
+
+1. 开始刷机: 注意勾选滑动确认刷入
+
+    [[https://github.com/MI3TD/tutorialres/blob/master/cm/2.2-CM.png|alt=octocat]]
