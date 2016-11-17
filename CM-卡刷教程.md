@@ -34,7 +34,7 @@
 
     [[https://github.com/MI3TD/tutorialres/blob/master/cm/2.1-WipeSystem.png|alt=octocat]]
 
-1. 选择 CM 卡刷包: 点击 "添加更多卡刷包", 点击 cm-****.zip (参考上图操作后得到下图的样子)
+1. 选择 CM 卡刷包: 点击 "添加更多卡刷包", 点击 cm-****.zip, 操作同上 (操作后得到下图的样子)
 
     [[https://github.com/MI3TD/tutorialres/blob/master/cm/2.2-CM.png|alt=octocat]]
 
