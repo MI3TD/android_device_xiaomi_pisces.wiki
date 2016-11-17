@@ -6,9 +6,12 @@
 * [Recovery](/MI3TD/android_bootable_recovery) &raquo; [更新日志](/MI3TD/android_bootable_recovery/wiki/更新日志)
 * [内核](/MI3TD/android_kernel_xiaomi_pisces) &raquo; [更新日志](/MI3TD/android_kernel_xiaomi_pisces/wiki/更新日志)
 
-----
+---
 * [[反馈问题]]
+* [[刷机教程]]
 * [QQ 内测群: 258186469](http://jq.qq.com/?_wv=1027&k=40Fep0f). 申请前请**仔细阅读**群介绍
+
+---
 * [微博](http://weibo.com/xuefer/) | [MI3TD 交流论坛](http://yaosuke.com/)
 * 外链
   * [深度调整分区教程](http://www.miui.com/thread-3417138-1-1.html) (完美)
