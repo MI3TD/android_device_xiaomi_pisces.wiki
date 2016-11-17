@@ -3,7 +3,7 @@
 
 ## 下载地址
 ### 内测版 下载地址
- * 请查看内测群置顶
+ * 请查看内测群置顶公告
 
 ### 所有公测版文件下载 (卡刷包/TWRP_Recovery/卡刷工具包/nvflash)
  * http://pan.baidu.com/s/1nvyEcw5#list/path=%2FXuefer'sAndroid
