@@ -2,11 +2,16 @@
 # 欢迎来到 MI3TD CM wiki
 
 ## 下载地址
-公测版/TWRP/卡刷工具包/gapps/xposed 下载地址
- * http://pan.baidu.com/s/1nvyEcw5#list/path=%2FXuefer'sAndroid (亲测 2Mbps, 即 260KB/s)
- * http://cloud.189.cn/t/vqMFRj36ZNFr (电信用户首选, 亲测 80Mbps 即 9~10 MB/s)
-内测版 下载地址
+### 内测版 下载地址
  * 请查看内测群置顶
+
+### 所有公测版文件下载 (卡刷包/TWRP_Recovery/卡刷工具包/nvflash)
+ * http://pan.baidu.com/s/1nvyEcw5#list/path=%2FXuefer'sAndroid
+
+    (亲测 2Mbps, 即 260KB/s)
+ * http://cloud.189.cn/t/vqMFRj36ZNFr
+
+    (电信用户首选, 亲测 80Mbps 即 9~10 MB/s)
 
 ## 声明
 (2015-03-04 ~ 本页最后修改日)
