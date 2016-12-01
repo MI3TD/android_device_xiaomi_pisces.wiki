@@ -1,4 +1,5 @@
 * [[首页/下载|Home]]
+* [[常见问题|Faq]]
 * [[CM 12.1 更新日志]]
 * [[CM 13.0 更新日志]]
 * [[CM 14.1 更新日志]]
@@ -7,7 +8,7 @@
 * [内核](/MI3TD/android_kernel_xiaomi_pisces) &raquo; [更新日志](/MI3TD/android_kernel_xiaomi_pisces/wiki/更新日志)
 
 ---
-* [[反馈问题]]
+* [[常见问题|Faq]] | [[反馈问题]]
 * [[刷机教程]] (必读)
   * [[CM 卡刷教程]]
   * [深度调整分区教程](http://www.miui.com/thread-3417138-1-1.html) (完美)
