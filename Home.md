@@ -6,7 +6,7 @@
  * 请查看内测 258186469 群置顶公告
 
 ### 所有公测版文件下载 (卡刷包/TWRP_Recovery/卡刷工具包/nvflash)
- * http://pan.baidu.com/s/1nvyEcw5#list/path=%2FXuefer'sAndroid
+ * https://pan.baidu.com/s/1nvyEcw5#list/path=%2FXuefer'sAndroid%2FXuefer'sAndroid
 
     (亲测 2Mbps, 即 260KB/s)
  * http://cloud.189.cn/t/vqMFRj36ZNFr
