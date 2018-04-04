@@ -6,10 +6,10 @@
  * 请查看内测 258186469 群置顶公告
 
 ### 所有公测版文件下载 (卡刷包/TWRP_Recovery/卡刷工具包/nvflash)
- * https://pan.baidu.com/s/1nvOO5Ln#list/path=%2FXuefer'sAndroid%2FXuefer'sAndroid
+ * https://pan.baidu.com/s/1NaFM9vJijU4pRzvS4zIekA#list/path=%2FXuefer'sAndroid%2FXuefer'sAndroid&parentPath=%2FXuefer'sAndroid
 
     (亲测 2Mbps, 即 260KB/s)
- * http://cloud.189.cn/t/vqMFRj36ZNFr
+ * ...
 
     (电信用户首选, 亲测 80Mbps 即 9~10 MB/s)
 
